@@ -1,0 +1,3 @@
+Bug ID,Title,Severity,Steps,Expected,Actual
+BUG_001,Login not working,High,Click login,User logged in,Nothing happens
+BUG_002,API returns 500,Critical,Call API,200 response,500 error
